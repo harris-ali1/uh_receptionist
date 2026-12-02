@@ -1,0 +1,20 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Rebuilt from data/ by `uh-robot build-index`
+index/
+data/processed/
+
+# Secrets (keys are read from environment variables; never commit them)
+.env
+*.key
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

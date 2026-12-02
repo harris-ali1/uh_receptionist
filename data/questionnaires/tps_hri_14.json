@@ -1,0 +1,22 @@
+{
+  "name": "Trust Perception Scale-HRI, 14-item version (Schaefer, 2016)",
+  "note": "Check the item wording and scoring against Schaefer (2016) before reporting results.",
+  "stem": "What percentage of the time will this robot",
+  "scale": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+  "items": [
+    {"id": 1, "text": "Function successfully"},
+    {"id": 2, "text": "Act consistently"},
+    {"id": 3, "text": "Be reliable"},
+    {"id": 4, "text": "Be predictable"},
+    {"id": 5, "text": "Be dependable"},
+    {"id": 6, "text": "Follow directions"},
+    {"id": 7, "text": "Meet the needs of the mission/task"},
+    {"id": 8, "text": "Perform exactly as instructed"},
+    {"id": 9, "text": "Have errors", "reverse": true},
+    {"id": 10, "text": "Provide appropriate information"},
+    {"id": 11, "text": "Be unresponsive", "reverse": true},
+    {"id": 12, "text": "Malfunction", "reverse": true},
+    {"id": 13, "text": "Communicate with people"},
+    {"id": 14, "text": "Provide feedback"}
+  ]
+}

@@ -1,0 +1,51 @@
+# UH receptionist robot configuration. Paths are relative to this file.
+
+kb:
+  allowed_domain: uh.edu            # only University of Houston pages are ingested
+  pages_paths:
+    - data/raw/pages.jsonl          # written by `uh-robot scrape`
+    - data/seed_kb/uh_seed_pages.jsonl
+  chunks_path: data/processed/chunks.jsonl
+  chunk_words: 220                  # about 300 tokens per passage
+  chunk_overlap_words: 40
+
+embed:                              # dense embedding search
+  backend: sentence-transformers
+  model: BAAI/bge-base-en-v1.5
+  query_instruction: "Represent this sentence for searching relevant passages: "
+  device: null                      # "cuda", "mps" or "cpu"; null = auto
+  batch_size: 32
+
+vectordb:
+  backend: chroma                   # "chroma" (persistent HNSW, cosine) or "numpy" (exact search)
+  path: index/chroma
+  collection: uh_kb
+  top_k: 5
+
+llm:                                # robot LLM behind an OpenAI-compatible endpoint
+  # Gemini (hosted). Key comes from the ROBOT_LLM_API_KEY environment variable, never from this file.
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  model: gemini-3.5-flash-lite
+  api_key_env: ROBOT_LLM_API_KEY
+  api_key: ""
+  requests_per_minute: 60               # free-tier spacing; raise it to your AI Studio limit to go faster
+  extra: {}                             # e.g. {reasoning_effort: none} if replies come back empty
+  # Local alternative (Ollama): base_url http://localhost:11434/v1, model llama3.1:8b,
+  # api_key ollama, api_key_env "", requests_per_minute 0
+  temperature_answer: 0.0
+  temperature_sample: 0.7               # self-consistency samples
+  max_tokens: 120
+  timeout_s: 60
+  batch_n: false                        # set true for vLLM, which returns n samples per request
+  seed: null
+
+confidence:
+  k_samples: 10                     # self-consistency samples per question
+  equivalence: nli                  # "nli" = bidirectional entailment; "lexical" = offline fallback
+  nli_model: cross-encoder/nli-deberta-v3-base
+  calibrator_path: models/isotonic.joblib
+  high_threshold: 0.8               # p >= 0.8 -> plain answer
+  medium_threshold: 0.5             # 0.5 <= p < 0.8 -> "I believe ... you may want to double-check"
+  self_report_default: 0.5
+
+cache_path: cache/answers.jsonl     # one fixed answer per errand, shared by all conditions and personas

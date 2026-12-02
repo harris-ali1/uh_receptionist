@@ -1,0 +1,49 @@
+# Public University of Houston pages to scrape (one URL per line). Only *.uh.edu hosts are fetched.
+# Each errand's gold_url points at one of these pages. Several pages hold look-alike facts
+# (room numbers in the same building, hours that differ by one day, 713-743 phone numbers) on purpose:
+# those are where the robot makes genuine retrieval and reading mistakes.
+
+# Campus overview and building codes (already in the seed KB)
+https://uh.edu/undergraduate-admissions/visit/campus-visit/selfguidedtour_web
+https://www.uh.edu/infotech/services/facilities-equipment/supported-classrooms/uh/index.php
+
+# Health 2 Building: CAPS, Student Health Center, Campus Pharmacy, Health Sciences Library
+https://www.uh.edu/caps/about/contact/index.php
+https://www.uh.edu/caps/about/hours/index.php
+https://www.uh.edu/healthcenter/about/location/index.php
+https://uh.edu/healthcenter/about/hours/
+
+# Classroom and Business Building: Writing Center, CASA testing, tutoring, testing services
+https://www.uh.edu/writing-center/about-us/location/
+https://www.uh.edu/casa/location.php
+
+# Student Service Center 1: LAUNCH, Career Services
+https://www.uh.edu/ussc/launch/contact-us/index.php
+https://www.uh.edu/ucs/about/contact/
+
+# Student Centers: Dean of Students, ISSS, event booking, bank, Campus Store, IT help
+https://www.uh.edu/dos/about-us/office-info/index.php
+https://uh.edu/oisss/about-us/location
+https://www.uh.edu/issso/services/appointments/index.php
+https://www.uh.edu/studentcenters/about-us/faq/index.php
+
+# 4434 University Drive: Cougar One Stop, Cougar Card, UHPD sub-station
+https://www.uh.edu/one-stop/index.php
+https://www.uh.edu/af-university-services/cougarcard/contact-us/
+https://www.uh.edu/police/contact/index.php
+
+# Campus Recreation and Wellness Center
+https://uh.edu/recreation/facilities/facility-hours/
+https://www.uh.edu/wellness/about_us/office-locations-and-hours/index
+
+# Parking
+https://www.uh.edu/parking/parking-on-campus/visitor/index.php
+https://www.uh.edu/parking/parking-on-campus/where-to-park-on-campus/index.php
+
+# Libraries, accessibility, housing, graduate school, facilities, registrar
+https://libraries.uh.edu/branches/
+https://www.uh.edu/accessibility/about/contact-us/
+https://www.uh.edu/housing/about/contact-us/index.php
+https://www.uh.edu/graduate-school/contact-us/index1.php
+https://uh.edu/facilities/location-and-hours
+https://www.uh.edu/enrollment-services/registrar/our-team/index.php

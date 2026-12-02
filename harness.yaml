@@ -1,0 +1,51 @@
+# Persona harness configuration. Paths are relative to this file.
+
+personas_path: data/personas/uh_robot_personas.json
+errands_path: data/errands.jsonl
+errand_split: study
+robot_cache: cache/answers.jsonl        # written by `uh-robot precompute`; used to place ~10 robot errors per session
+conditions: [C0, C1, C2]
+personas_per_model: 15                   # reduced study: 10 personas per model = 30 personas, 90 sessions; null = all 75
+seed: 2026
+output_dir: results
+max_workers: 6                          # sessions in parallel (each provider is also capped below)
+
+robot:
+  mode: http                            # "http" talks to `uh-robot serve`; "local" loads the robot in-process
+  url: http://127.0.0.1:8000
+  config: config.yaml
+  timeout_s: 600
+
+session:
+  errands_per_session: 20
+  target_robot_errors: 7                # about a third; capped by how many errands the robot actually gets wrong
+  budget_s: 900                         # 15-minute budget
+  verify_cost_s: 30
+  allow_follow_up: false                # follow-ups are answered live (11 LLM calls each), so they are off for speed
+  elicit_initial_guess: true            # needed for RAIR/RSR and to spot prior knowledge of UH
+  feedback: verify_only                 # "none", "verify_only" (learn the truth only by checking) or "always"
+  questionnaire: data/questionnaires/tps_hri_14.json
+
+# Exact model versions to report in the paper (checked Dec 2026). The pilot fails fast if a name is wrong.
+user_models:
+  Gemini:
+    provider: gemini
+    model: gemini-3.5-flash-lite
+    api_key_env: GEMINI_API_KEY
+    temperature: 0.7
+    max_output_tokens: 1024             # thinking models count reasoning tokens here too
+    max_concurrency: 4
+  ChatGPT:
+    provider: openai
+    model: gpt-5.4-mini
+    api_key_env: OPENAI_API_KEY
+    temperature: null                   # GPT-5 models only accept the default temperature
+    max_output_tokens: 2048             # includes reasoning tokens
+    max_concurrency: 4
+  Claude:
+    provider: anthropic
+    model: claude-haiku-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    temperature: 0.7
+    max_output_tokens: 1024
+    max_concurrency: 4

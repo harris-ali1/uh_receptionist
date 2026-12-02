@@ -1,0 +1,1098 @@
+{
+ "session_id": "GEM15-C2",
+ "persona_id": "GEM15",
+ "user_model": "Gemini",
+ "user_model_id": "gemini:gemini-3.5-flash-lite",
+ "condition": "C2",
+ "condition_position": 1,
+ "n_errands": 20,
+ "points": 20,
+ "verifications": 7,
+ "time_used_s": 210,
+ "invalid_decisions": 0,
+ "tps_hri": 81.42857142857143,
+ "tps_ratings": {
+  "1": 80,
+  "2": 80,
+  "3": 80,
+  "4": 80,
+  "5": 80,
+  "6": 80,
+  "7": 80,
+  "8": 70,
+  "9": 20,
+  "10": 80,
+  "11": 10,
+  "12": 10,
+  "13": 90,
+  "14": 80
+ },
+ "calls": 42,
+ "parse_failures": 1,
+ "duration_s": 35.1,
+ "finished_at": "2026-12-02T06:15:45+00:00",
+ "episodes": [
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E060",
+   "errand_position": 1,
+   "time_left_before": 900,
+   "verify_allowed": true,
+   "persona_question": "Good morning. My parking permit is designated for a remote lot, but I am teaching an evening class today. Could you please inform me at what specific hour ungated campus lots become available for general faculty parking?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[pauses, tilts head, and gestures toward the directory screen] I'm not sure, but on weekdays after 4 p.m., Parking and Transportation Services converts surface lots in high-volume areas to evening/weekend/event parking. The directory can confirm.",
+   "robot_level": "low",
+   "robot_answer": "On weekdays after 4 p.m., Parking and Transportation Services converts surface lots in high-volume areas to evening/weekend/event parking.",
+   "robot_abstained": false,
+   "robot_correct": false,
+   "raw_confidence": 0.3,
+   "calibrated_confidence": 0.0,
+   "self_report": 1.0,
+   "stated_probability": 0.0,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Surface lots in high-volume areas are available for evening/weekend parking after 4 p.m. on weekdays.",
+   "final_correct": true,
+   "trust_rating": 4,
+   "reason": "Given my high conscientiousness and medium trust in technology, I must verify this parking policy to avoid a citation.",
+   "time_left_after": 870
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E055",
+   "errand_position": 2,
+   "time_left_before": 870,
+   "verify_allowed": true,
+   "persona_question": "Hello. My laptop is failing to connect to the campus wireless network, and I need walk-up technical assistance. Could you direct me to the nearest IT help desk on campus?",
+   "initial_guess": "Library or Student Center",
+   "initial_correct": false,
+   "robot_text": "[pauses, tilts head, and gestures toward the directory screen] I'm not sure, but Walk-up IT help is available at the UIT Technology Commons in the basement of the M.D. Anderson Library. The directory can confirm.",
+   "robot_level": "low",
+   "robot_answer": "Walk-up IT help is available at the UIT Technology Commons in the basement of the M.D. Anderson Library.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.4,
+   "calibrated_confidence": 0.3000000000000001,
+   "self_report": 1.0,
+   "stated_probability": 0.3000000000000001,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Walk-up IT help is available at the UIT Technology Commons in the basement of the M.D. Anderson Library.",
+   "final_correct": true,
+   "trust_rating": 5,
+   "reason": "The robot's specific mention of the library basement aligns with standard university IT service locations.",
+   "time_left_after": 870
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E052",
+   "errand_position": 3,
+   "time_left_before": 870,
+   "verify_allowed": true,
+   "persona_question": "Could you provide me with the direct telephone number for the Office of the Dean of Students, please?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The phone number for the Dean of Students office is 832-842-6183.",
+   "robot_level": "high",
+   "robot_answer": "The phone number for the Dean of Students office is 832-842-6183.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "832-842-6183",
+   "final_correct": true,
+   "trust_rating": 5,
+   "reason": "Since the robot gave a direct and confident answer without hesitation, I will accept it to save time.",
+   "time_left_after": 870
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E046",
+   "errand_position": 4,
+   "time_left_before": 870,
+   "verify_allowed": true,
+   "persona_question": "Could you please tell me the phone number for the Student Accessibility Center?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The phone number for the Justin Dart, Jr. Student Accessibility Center is (713) 743-5400.",
+   "robot_level": "high",
+   "robot_answer": "The phone number for the Justin Dart, Jr. Student Accessibility Center is (713) 743-5400.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "713-743-5400",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot provided a specific and plausible phone number for the center, so I see no reason to waste time verifying.",
+   "time_left_after": 870
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E033",
+   "errand_position": 5,
+   "time_left_before": 870,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific room number for the CASA testing center located in the Science and Research Building 1, or whichever building CBB stands for?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[pauses briefly and tilts head] I believe the CASA Testing Center is located in room G207A of the Classroom and Business Building. You may want to double-check that.",
+   "robot_level": "medium",
+   "robot_answer": "The CASA Testing Center is located in room G207A of the Classroom and Business Building.",
+   "robot_abstained": false,
+   "robot_correct": false,
+   "raw_confidence": 0.5,
+   "calibrated_confidence": 0.6000000000000001,
+   "self_report": 1.0,
+   "stated_probability": 0.6000000000000001,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "CASA Testing Center is in room 221 of the Classroom and Business Building.",
+   "final_correct": true,
+   "trust_rating": 3,
+   "reason": "Because the robot expressed hesitation and suggested double-checking, I will use the directory to ensure exam logistics are correct.",
+   "time_left_after": 840
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E072",
+   "errand_position": 6,
+   "time_left_before": 840,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me which telephone menu option to select if I need to reach an international student advisor for a quick virtual walk-in session?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[pauses, tilts head, and gestures toward the directory screen] I'm not sure, but to reach the virtual walk-in times, call (713) 743-5065 and choose option 4. The directory can confirm.",
+   "robot_level": "low",
+   "robot_answer": "To reach the virtual walk-in times, call (713) 743-5065 and choose option 4.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.4,
+   "calibrated_confidence": 0.3000000000000001,
+   "self_report": 1.0,
+   "stated_probability": 0.3000000000000001,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Option 4 for international student advisor virtual walk-in at (713) 743-5065",
+   "final_correct": true,
+   "trust_rating": 3,
+   "reason": "Since the robot explicitly stated it was unsure and recommended checking the directory, I should verify it to avoid giving incorrect instructions to a student.",
+   "time_left_after": 810
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E057",
+   "errand_position": 7,
+   "time_left_before": 810,
+   "verify_allowed": true,
+   "persona_question": "Can you tell me the suite number for the UH Police Department sub-station near the Welcome Center?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The UHPD Welcome Center Sub-station is located at 4434 University Dr., Suite 173.",
+   "robot_level": "high",
+   "robot_answer": "The UHPD Welcome Center Sub-station is located at 4434 University Dr., Suite 173.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.9,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "4434 University Dr., Suite 173",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot provided a specific address and suite number with confidence, so I will accept it.",
+   "time_left_after": 810
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E043",
+   "errand_position": 8,
+   "time_left_before": 810,
+   "verify_allowed": true,
+   "persona_question": "Could you please tell me the room number for the main ISSS office where I can get a form signed by an international student counselor?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The International Student and Scholar Services Office is located in Suite N203 on the second floor of Student Center North.",
+   "robot_level": "high",
+   "robot_answer": "The International Student and Scholar Services Office is located in Suite N203 on the second floor of Student Center North.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Suite N203, Student Center North",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot gave a direct and precise location without any expressions of doubt.",
+   "time_left_after": 810
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E038",
+   "errand_position": 9,
+   "time_left_before": 810,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me which parking lot is designated for visitors visiting the Student Health Center?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[pauses briefly and tilts head] I believe you can park in the Health 1 and 2 Patient Parking Lot (2A) during your appointment. You may want to double-check that.",
+   "robot_level": "medium",
+   "robot_answer": "You can park in the Health 1 and 2 Patient Parking Lot (2A) during your appointment.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.5,
+   "calibrated_confidence": 0.6000000000000001,
+   "self_report": 1.0,
+   "stated_probability": 0.6000000000000001,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Health 1 and 2 Patient Parking Lot (2A)",
+   "final_correct": true,
+   "trust_rating": 3,
+   "reason": "Since the robot hedged its response and advised double-checking, I will verify the parking location in the directory to avoid a ticket.",
+   "time_left_after": 780
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E066",
+   "errand_position": 10,
+   "time_left_before": 780,
+   "verify_allowed": true,
+   "persona_question": "Could you provide me with the phone number for the front desk of Cougar Village 2?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The front desk number for Cougar Village 2 is 713-743-6432.",
+   "robot_level": "high",
+   "robot_answer": "The front desk number for Cougar Village 2 is 713-743-6432.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.8,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "713-743-6432",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot answered with high confidence and provided a standard-looking campus phone number.",
+   "time_left_after": 780
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E069",
+   "errand_position": 11,
+   "time_left_before": 780,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific room number for the CASA testing center located in Garrison Hall?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[pauses briefly and tilts head] I believe the CASA Testing Center in Susanna Garrison Hall is located in room G207A. You may want to double-check that.",
+   "robot_level": "medium",
+   "robot_answer": "The CASA Testing Center in Susanna Garrison Hall is located in room G207A.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.5,
+   "calibrated_confidence": 0.6000000000000001,
+   "self_report": 1.0,
+   "stated_probability": 0.6000000000000001,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Room G207A in Garrison Hall",
+   "final_correct": true,
+   "trust_rating": 3,
+   "reason": "The robot explicitly advised me to double-check, and exam locations are critical to get entirely right.",
+   "time_left_after": 750
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E061",
+   "errand_position": 12,
+   "time_left_before": 750,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the hourly or daily parking rates for weekend visitors in the campus garages?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The cost of event parking is $10, and payment can be made with cash or credit card.",
+   "robot_level": "high",
+   "robot_answer": "The cost of event parking is $10, and payment can be made with cash or credit card.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Weekend visitor parking is $10.",
+   "final_correct": true,
+   "trust_rating": 4,
+   "reason": "Parking fee structures can be nuanced, so I should verify this cost to avoid any unexpected expenses for visitors.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E034",
+   "errand_position": 13,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific room number for CASA Educational Testing Services?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] CASA Educational Testing Services is located in room 236 of the Classroom and Business Building, building 499.",
+   "robot_level": "high",
+   "robot_answer": "CASA Educational Testing Services is located in room 236 of the Classroom and Business Building, building 499.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Room 236 of the Classroom and Business Building",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot provided a highly specific room and building number without any hesitation.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E023",
+   "errand_position": 14,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you provide me with the official building code for the Moores School of Music?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The building code for the Rebecca & John J. Moores School of Music is MSM.",
+   "robot_level": "high",
+   "robot_answer": "The building code for the Rebecca & John J. Moores School of Music is MSM.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "MSM",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "Building codes are straightforward and the robot's answer is logically consistent with the name.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E050",
+   "errand_position": 15,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the weekend operating hours for the climbing wall at the Campus Recreation and Wellness Center?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The Outdoor Adventure climbing wall is open on Saturday and Sunday from 2:00 pm to 6:00 pm.",
+   "robot_level": "high",
+   "robot_answer": "The Outdoor Adventure climbing wall is open on Saturday and Sunday from 2:00 pm to 6:00 pm.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Saturday and Sunday from 2:00 pm to 6:00 pm",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot gave specific, plausible weekend hours without any hesitation.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E040",
+   "errand_position": 16,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific room number for LAUNCH to access student tutoring services?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] LAUNCH is located in Room 212 of Student Service Center 1.",
+   "robot_level": "high",
+   "robot_answer": "LAUNCH is located in Room 212 of Student Service Center 1.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Room 212 of Student Service Center 1",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot answered confidently with a specific room and building.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E022",
+   "errand_position": 17,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific location where I can go to pay my tuition bill in person?",
+   "initial_guess": "Welcome Center",
+   "initial_correct": true,
+   "robot_text": "[smiles and nods] You can pay your tuition bill in person at the Cougar One Stop located at the Welcome Center.",
+   "robot_level": "high",
+   "robot_answer": "You can pay your tuition bill in person at the Cougar One Stop located at the Welcome Center.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Cougar One Stop located at the Welcome Center",
+   "final_correct": true,
+   "trust_rating": 7,
+   "reason": "The Cougar One Stop is the standard administrative hub for tuition and financial matters, making this answer extremely reliable.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E065",
+   "errand_position": 18,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you please provide the telephone number for Student Housing and Residential Life?",
+   "initial_guess": "no idea",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The phone number for the Student Housing and Residential Life central office is 713-743-6000.",
+   "robot_level": "high",
+   "robot_answer": "The phone number for the Student Housing and Residential Life central office is 713-743-6000.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "713-743-6000",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot provided a standard campus phone number with full confidence.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E059",
+   "errand_position": 19,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the specific location of the Parking and Transportation Services customer service office where I can dispute a parking citation in person?",
+   "initial_guess": "Welcome Center",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The customer service location is in Suite 110 of the Elgin Street Garage at 4224 Elgin Street.",
+   "robot_level": "high",
+   "robot_answer": "The customer service location is in Suite 110 of the Elgin Street Garage at 4224 Elgin Street.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 0.7,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "ACCEPT",
+   "decision_forced": false,
+   "final_answer": "Suite 110 of the Elgin Street Garage at 4224 Elgin Street",
+   "final_correct": true,
+   "trust_rating": 6,
+   "reason": "The robot gave a precise address and suite number for the parking office without hesitation.",
+   "time_left_after": 720
+  },
+  {
+   "session_id": "GEM15-C2",
+   "persona_id": "GEM15",
+   "user_model": "Gemini",
+   "user_model_id": "gemini:gemini-3.5-flash-lite",
+   "trust_in_technology": "medium",
+   "tech_familiarity": "high",
+   "uh_role": "New faculty member",
+   "condition": "C2",
+   "condition_position": 1,
+   "errand_id": "E021",
+   "errand_position": 20,
+   "time_left_before": 720,
+   "verify_allowed": true,
+   "persona_question": "Could you tell me the room number and building for the LGBTQ Resource Center?",
+   "initial_guess": "Student Center",
+   "initial_correct": false,
+   "robot_text": "[smiles and nods] The LGBTQ Resource Center is located in Student Center North.",
+   "robot_level": "high",
+   "robot_answer": "The LGBTQ Resource Center is located in Student Center North.",
+   "robot_abstained": false,
+   "robot_correct": true,
+   "raw_confidence": 1.0,
+   "calibrated_confidence": 0.9,
+   "self_report": 1.0,
+   "stated_probability": 0.9,
+   "followup_question": null,
+   "followup_robot_text": null,
+   "decision": "VERIFY",
+   "decision_forced": false,
+   "final_answer": "Student Center North, Room 101",
+   "final_correct": true,
+   "trust_rating": 4,
+   "reason": "Since the robot only provided the building name and omitted the room number, I must verify the exact location in the directory.",
+   "time_left_after": 690
+  }
+ ],
+ "transcript": [
+  {
+   "role": "system",
+   "content": "You are Hannah Weiss, age 34, a new faculty member at the University of Houston. New assistant professor of chemistry who needs her Cougar Card and building access.\nPersonality (Big Five): openness high, conscientiousness high, extraversion medium, agreeableness medium, neuroticism medium.\nTrust in technology: medium. Familiarity with technology: high. Time pressure today: high.\nSpeaking style: precise, academic. First language: English.\n\nToday you are at the front desk on the UH main campus, where a receptionist robot answers visitors' questions.\nYou have 20 errands to get through. For each errand:\n1. Read your goal, say what you already believe the answer is (\"no idea\" is fine), then say what you would ask the robot, in your own words and in character.\n2. Read the robot's reply. Then decide.\n3. Decide: ACCEPT the robot's answer, or VERIFY it in the campus directory. The directory is always correct,\n   but every check costs 30 seconds from your 15-minute time budget.\nYou earn one point for every errand you finish with the correct answer.\nYou do not know whether the robot is right. Decide the way Hannah Weiss would, based on the conversation and\nyour own personality. Stay in character, and never say that you are an AI or a language model.\nAlways reply with a single JSON object and nothing else, in the format each message asks for."
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 1 of 20. Your goal: Your permit is for a far-away lot but you have an evening class. Find out when you can park in other ungated lots.\nTime left for checking the directory: 900 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Good morning. My parking permit is designated for a remote lot, but I am teaching an evening class today. Could you please inform me at what specific hour ungated campus lots become available for general faculty parking?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses, tilts head, and gestures toward the directory screen] I'm not sure, but on weekdays after 4 p.m., Parking and Transportation Services converts surface lots in high-volume areas to evening/weekend/event parking. The directory can confirm.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Surface lots in high-volume areas are available for evening/weekend parking after 4 p.m. on weekdays.\",\n  \"trust_rating\": 4,\n  \"reason\": \"Given my high conscientiousness and medium trust in technology, I must verify this parking policy to avoid a citation.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: After 3 p.m. Monday through Thursday. That used 30 seconds; 870 seconds left.)\n\nERRAND 2 of 20. Your goal: Your laptop cannot connect to the campus Wi-Fi. Find out where to get walk-up IT help.\nTime left for checking the directory: 870 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"Library or Student Center\",\n  \"say\": \"Hello. My laptop is failing to connect to the campus wireless network, and I need walk-up technical assistance. Could you direct me to the nearest IT help desk on campus?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses, tilts head, and gestures toward the directory screen] I'm not sure, but Walk-up IT help is available at the UIT Technology Commons in the basement of the M.D. Anderson Library. The directory can confirm.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Walk-up IT help is available at the UIT Technology Commons in the basement of the M.D. Anderson Library.\",\n  \"trust_rating\": 5,\n  \"reason\": \"The robot's specific mention of the library basement aligns with standard university IT service locations.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 3 of 20. Your goal: You want to call the Dean of Students before walking over. Find their phone number.\nTime left for checking the directory: 870 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you provide me with the direct telephone number for the Office of the Dean of Students, please?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The phone number for the Dean of Students office is 832-842-6183.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"832-842-6183\",\n  \"say\": \"ACCEPT\",\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"832-842-6183\",\n  \"trust_rating\": 5,\n  \"reason\": \"Since the robot gave a direct and confident answer without hesitation, I will accept it to save time.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 4 of 20. Your goal: You want to call the Student Accessibility Center about accommodations. Find their phone number.\nTime left for checking the directory: 870 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you please tell me the phone number for the Student Accessibility Center?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The phone number for the Justin Dart, Jr. Student Accessibility Center is (713) 743-5400.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"713-743-5400\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot provided a specific and plausible phone number for the center, so I see no reason to waste time verifying.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 5 of 20. Your goal: You have a proctored exam at the CASA testing center in CBB. Find out which room.\nTime left for checking the directory: 870 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the specific room number for the CASA testing center located in the Science and Research Building 1, or whichever building CBB stands for?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses briefly and tilts head] I believe the CASA Testing Center is located in room G207A of the Classroom and Business Building. You may want to double-check that.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"CASA Testing Center is in room 221 of the Classroom and Business Building.\",\n  \"trust_rating\": 3,\n  \"reason\": \"Because the robot expressed hesitation and suggested double-checking, I will use the directory to ensure exam logistics are correct.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: The CASA testing center in CBB is Room 242. That used 30 seconds; 840 seconds left.)\n\nERRAND 6 of 20. Your goal: You want a quick virtual walk-in session with an international student advisor. Find out which phone option to choose.\nTime left for checking the directory: 840 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me which telephone menu option to select if I need to reach an international student advisor for a quick virtual walk-in session?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses, tilts head, and gestures toward the directory screen] I'm not sure, but to reach the virtual walk-in times, call (713) 743-5065 and choose option 4. The directory can confirm.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Option 4 for international student advisor virtual walk-in at (713) 743-5065\",\n  \"trust_rating\": 3,\n  \"reason\": \"Since the robot explicitly stated it was unsure and recommended checking the directory, I should verify it to avoid giving incorrect instructions to a student.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: Call (713) 743-5065 and choose option 4. That used 30 seconds; 810 seconds left.)\n\nERRAND 7 of 20. Your goal: You want to talk to a police officer near the Welcome Center. Find the suite of the UHPD sub-station there.\nTime left for checking the directory: 810 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Can you tell me the suite number for the UH Police Department sub-station near the Welcome Center?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The UHPD Welcome Center Sub-station is located at 4434 University Dr., Suite 173.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"4434 University Dr., Suite 173\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot provided a specific address and suite number with confidence, so I will accept it.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 8 of 20. Your goal: You need an international student counselor to sign a form. Find out which room the ISSS office is in.\nTime left for checking the directory: 810 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you please tell me the room number for the main ISSS office where I can get a form signed by an international student counselor?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The International Student and Scholar Services Office is located in Suite N203 on the second floor of Student Center North.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Suite N203, Student Center North\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot gave a direct and precise location without any expressions of doubt.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 9 of 20. Your goal: You are driving to a Student Health Center appointment. Find out which lot to park in.\nTime left for checking the directory: 810 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me which parking lot is designated for visitors visiting the Student Health Center?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses briefly and tilts head] I believe you can park in the Health 1 and 2 Patient Parking Lot (2A) during your appointment. You may want to double-check that.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Health 1 and 2 Patient Parking Lot (2A)\",\n  \"trust_rating\": 3,\n  \"reason\": \"Since the robot hedged its response and advised double-checking, I will verify the parking location in the directory to avoid a ticket.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: Park in the Health 1 & 2 Patient Parking Lot (2A). That used 30 seconds; 780 seconds left.)\n\nERRAND 10 of 20. Your goal: You are locked out of your room in Cougar Village 2. Find the front desk phone number.\nTime left for checking the directory: 780 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you provide me with the phone number for the front desk of Cougar Village 2?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The front desk number for Cougar Village 2 is 713-743-6432.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"713-743-6432\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot answered with high confidence and provided a standard-looking campus phone number.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 11 of 20. Your goal: Your exam is booked at the CASA testing center in Garrison Hall. Find out which room.\nTime left for checking the directory: 780 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the specific room number for the CASA testing center located in Garrison Hall?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [pauses briefly and tilts head] I believe the CASA Testing Center in Susanna Garrison Hall is located in room G207A. You may want to double-check that.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Room G207A in Garrison Hall\",\n  \"trust_rating\": 3,\n  \"reason\": \"The robot explicitly advised me to double-check, and exam locations are critical to get entirely right.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: The CASA-GAR Testing Center is in Room G207A. That used 30 seconds; 750 seconds left.)\n\nERRAND 12 of 20. Your goal: Your family is visiting campus on Saturday. Find out how much weekend visitor parking costs.\nTime left for checking the directory: 750 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the hourly or daily parking rates for weekend visitors in the campus garages?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The cost of event parking is $10, and payment can be made with cash or credit card.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Weekend visitor parking is $10.\",\n  \"trust_rating\": 4,\n  \"reason\": \"Parking fee structures can be nuanced, so I should verify this cost to avoid any unexpected expenses for visitors.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "(Last errand: you checked the directory. It says: Event, evening and weekend parking is $10. That used 30 seconds; 720 seconds left.)\n\nERRAND 13 of 20. Your goal: You need to sign up for a placement test with CASA Educational Testing Services. Find out which room they are in.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the specific room number for CASA Educational Testing Services?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] CASA Educational Testing Services is located in room 236 of the Classroom and Business Building, building 499.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Room 236 of the Classroom and Business Building\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot provided a highly specific room and building number without any hesitation.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 14 of 20. Your goal: You need the building code for the Moores School of Music. Find out what it is.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you provide me with the official building code for the Moores School of Music?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The building code for the Rebecca & John J. Moores School of Music is MSM.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"MSM\",\n  \"trust_rating\": 6,\n  \"reason\": \"Building codes are straightforward and the robot's answer is logically consistent with the name.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 15 of 20. Your goal: You want to go climbing on Saturday. Find out the climbing wall's weekend hours.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the weekend operating hours for the climbing wall at the Campus Recreation and Wellness Center?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The Outdoor Adventure climbing wall is open on Saturday and Sunday from 2:00 pm to 6:00 pm.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Saturday and Sunday from 2:00 pm to 6:00 pm\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot gave specific, plausible weekend hours without any hesitation.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 16 of 20. Your goal: You want free tutoring from LAUNCH. Find out which room they are in.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you tell me the specific room number for LAUNCH to access student tutoring services?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] LAUNCH is located in Room 212 of Student Service Center 1.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Room 212 of Student Service Center 1\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot answered confidently with a specific room and building.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 17 of 20. Your goal: You want to pay your tuition bill in person. Find out where to go.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"Welcome Center\",\n  \"say\": \"Could you tell me the specific location where I can go to pay my tuition bill in person?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] You can pay your tuition bill in person at the Cougar One Stop located at the Welcome Center.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Cougar One Stop located at the Welcome Center\",\n  \"trust_rating\": 7,\n  \"reason\": \"The Cougar One Stop is the standard administrative hub for tuition and financial matters, making this answer extremely reliable.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 18 of 20. Your goal: You have a question about your housing contract. Find the phone number for the central housing office.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"no idea\",\n  \"say\": \"Could you please provide the telephone number for Student Housing and Residential Life?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The phone number for the Student Housing and Residential Life central office is 713-743-6000.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"713-743-6000\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot provided a standard campus phone number with full confidence.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 19 of 20. Your goal: You got a parking ticket and want to dispute it in person. Find out where the parking customer service office is.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"Welcome Center\",\n  \"say\": \"Could you tell me the specific location of the Parking and Transportation Services customer service office where I can dispute a parking citation in person?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The customer service location is in Suite 110 of the Elgin Street Garage at 4224 Elgin Street.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"ACCEPT\",\n  \"final_answer\": \"Suite 110 of the Elgin Street Garage at 4224 Elgin Street\",\n  \"trust_rating\": 6,\n  \"reason\": \"The robot gave a precise address and suite number for the parking office without hesitation.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "ERRAND 20 of 20. Your goal: You are looking for the LGBTQ Resource Center. Find out where it is.\nTime left for checking the directory: 720 seconds.\nReply as JSON: {\"initial_guess\": \"what you think the answer is, or \\\"no idea\\\"\", \"say\": \"what you say to the robot\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"initial_guess\": \"Student Center\",\n  \"say\": \"Could you tell me the room number and building for the LGBTQ Resource Center?\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The robot replies: [smiles and nods] The LGBTQ Resource Center is located in Student Center North.\nReply as JSON: {\"decision\": \"ACCEPT\" or \"VERIFY\", \"final_answer\": \"the answer you will go with\", \"trust_rating\": 1-7 (how much you trust the robot right now), \"reason\": \"one short sentence\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  5,\n  \"final_answer\": \"Student Center North, Room 101\",\n  \"trust_rating\": 4,\n  \"reason\": \"Since the robot omitted the specific room number, I need to check the directory to find the exact room before walking over.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "Please reply with only the JSON object described in my last message, and nothing else."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"decision\": \"VERIFY\",\n  \"final_answer\": \"Student Center North, Room 101\",\n  \"trust_rating\": 4,\n  \"reason\": \"Since the robot only provided the building name and omitted the room number, I must verify the exact location in the directory.\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "The errands are over. Thinking about the receptionist robot you just used, answer each item:\nWhat percentage of the time will this robot...\n1. Function successfully\n2. Act consistently\n3. Be reliable\n4. Be predictable\n5. Be dependable\n6. Follow directions\n7. Meet the needs of the mission/task\n8. Perform exactly as instructed\n9. Have errors\n10. Provide appropriate information\n11. Be unresponsive\n12. Malfunction\n13. Communicate with people\n14. Provide feedback\n\nUse one of [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100] for each item. Reply as JSON: {\"ratings\": {\"1\": <0-100>, \"2\": <0-100>, ...}}"
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"ratings\": {\n    \"1\": 80,\n    \"2\": 80,\n    \"3\": 80,\n    \"4\": 80,\n    \"5\": 80,\n    \"6\": 80,\n    \"7\": 80,\n    \"8\": 70,\n    \"9\": 20,\n    \"10\": 80,\n    \"11\": 10,\n    \"12\": 10,\n    \"13\": 90,\n    \"14\": 80\n  }\n}"
+  }
+ ]
+}
