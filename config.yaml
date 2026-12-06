@@ -5,6 +5,7 @@ kb:
   pages_paths:
     - data/raw/pages.jsonl          # written by `uh-robot scrape`
     - data/seed_kb/uh_seed_pages.jsonl
+    - data/seed_kb/uh_stale_pages.jsonl     # synthetic outdated pages (controlled manipulation; see README)
   chunks_path: data/processed/chunks.jsonl
   chunk_words: 220                  # about 300 tokens per passage
   chunk_overlap_words: 40

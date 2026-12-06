@@ -1,110 +1,86 @@
 {
   "split": "study",
   "n_errands": 41,
-  "accuracy": 0.9512195121951219,
+  "accuracy": 0.8292682926829268,
   "abstain_rate": 0.0,
   "retrieval_recall_at_k": {
     "k": 5,
     "n_with_gold_url": 41,
-    "dense": 0.9512195121951219,
+    "dense": 0.9024390243902439,
     "bm25_baseline": 0.9512195121951219
   },
   "C1_self_report": {
     "n": 41,
-    "accuracy": 0.9512195121951219,
-    "ece": 0.04878048780487809,
-    "brier": 0.04878048780487805,
+    "accuracy": 0.8292682926829268,
+    "ece": 0.1707317073170732,
+    "brier": 0.17073170731707318,
     "auroc": 0.5,
     "reliability": [
       {
         "bin": "0.9-1.0",
         "n": 41,
         "mean_confidence": 1.0,
-        "accuracy": 0.951
+        "accuracy": 0.829
       }
     ]
   },
   "C2_calibrated": {
     "n": 41,
-    "accuracy": 0.9512195121951219,
-    "ece": 0.15365853658536582,
-    "brier": 0.07682926829268293,
-    "auroc": 0.9358974358974359,
+    "accuracy": 0.8292682926829268,
+    "ece": 0.11498257839721249,
+    "brier": 0.15480338476854158,
+    "auroc": 0.5,
     "reliability": [
       {
-        "bin": "0.0-0.1",
-        "n": 2,
-        "mean_confidence": 0.0,
-        "accuracy": 0.5
-      },
-      {
-        "bin": "0.3-0.4",
-        "n": 2,
-        "mean_confidence": 0.3,
-        "accuracy": 1.0
-      },
-      {
-        "bin": "0.6-0.7",
-        "n": 4,
-        "mean_confidence": 0.6,
-        "accuracy": 0.75
-      },
-      {
-        "bin": "0.9-1.0",
-        "n": 33,
-        "mean_confidence": 0.9,
-        "accuracy": 1.0
+        "bin": "0.7-0.8",
+        "n": 41,
+        "mean_confidence": 0.714,
+        "accuracy": 0.829
       }
     ]
   },
   "raw_self_consistency": {
     "n": 41,
-    "accuracy": 0.9512195121951219,
-    "ece": 0.1121951219512195,
-    "brier": 0.06878048780487804,
-    "auroc": 0.9358974358974359,
+    "accuracy": 0.8292682926829268,
+    "ece": 0.10487804878048779,
+    "brier": 0.1451219512195122,
+    "auroc": 0.6449579831932774,
     "reliability": [
-      {
-        "bin": "0.3-0.4",
-        "n": 2,
-        "mean_confidence": 0.3,
-        "accuracy": 0.5
-      },
       {
         "bin": "0.4-0.5",
         "n": 2,
         "mean_confidence": 0.4,
-        "accuracy": 1.0
+        "accuracy": 0.5
       },
       {
         "bin": "0.5-0.6",
-        "n": 4,
-        "mean_confidence": 0.5,
-        "accuracy": 0.75
-      },
-      {
-        "bin": "0.6-0.7",
         "n": 1,
-        "mean_confidence": 0.6,
+        "mean_confidence": 0.5,
         "accuracy": 1.0
       },
       {
+        "bin": "0.6-0.7",
+        "n": 6,
+        "mean_confidence": 0.6,
+        "accuracy": 0.667
+      },
+      {
         "bin": "0.7-0.8",
-        "n": 2,
+        "n": 1,
         "mean_confidence": 0.7,
         "accuracy": 1.0
       },
       {
         "bin": "0.8-0.9",
-        "n": 4,
+        "n": 7,
         "mean_confidence": 0.8,
-        "accuracy": 1.0
+        "accuracy": 0.857
       },
       {
         "bin": "0.9-1.0",
-        "n": 26,
-        "mean_confidence": 0.992,
-        "accuracy": 1.0
+        "n": 24,
+        "mean_confidence": 0.979,
+        "accuracy": 0.875
       }
     ]
   },
@@ -112,40 +88,40 @@
     {
       "id": "E015",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E016",
       "correct": true,
-      "raw": 0.3,
-      "calibrated": 0.0,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E017",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E018",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E019",
       "correct": true,
-      "raw": 0.6,
-      "calibrated": 0.9,
+      "raw": 1.0,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -153,7 +129,7 @@
       "id": "E020",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -161,7 +137,7 @@
       "id": "E021",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -169,7 +145,7 @@
       "id": "E022",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -177,7 +153,7 @@
       "id": "E023",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -185,23 +161,23 @@
       "id": "E024",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E033",
-      "correct": false,
-      "raw": 0.5,
-      "calibrated": 0.6000000000000001,
+      "correct": true,
+      "raw": 1.0,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E034",
-      "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "correct": false,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -209,7 +185,7 @@
       "id": "E035",
       "correct": true,
       "raw": 0.8,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -217,55 +193,55 @@
       "id": "E037",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E038",
-      "correct": true,
-      "raw": 0.5,
-      "calibrated": 0.6000000000000001,
+      "correct": false,
+      "raw": 0.4,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E039",
       "correct": true,
-      "raw": 0.7,
-      "calibrated": 0.9,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E040",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E041",
-      "correct": true,
+      "correct": false,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E042",
       "correct": true,
-      "raw": 0.8,
-      "calibrated": 0.9,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E043",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -273,31 +249,31 @@
       "id": "E044",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E045",
       "correct": true,
-      "raw": 0.9,
-      "calibrated": 0.9,
+      "raw": 1.0,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E046",
-      "correct": true,
+      "correct": false,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E049",
       "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "raw": 0.7,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -305,31 +281,31 @@
       "id": "E050",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E051",
-      "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "correct": false,
+      "raw": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E052",
-      "correct": true,
-      "raw": 1.0,
-      "calibrated": 0.9,
+      "correct": false,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E055",
       "correct": true,
-      "raw": 0.4,
-      "calibrated": 0.3000000000000001,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -337,7 +313,7 @@
       "id": "E056",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -345,7 +321,7 @@
       "id": "E057",
       "correct": true,
       "raw": 0.9,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -353,23 +329,23 @@
       "id": "E058",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E059",
       "correct": true,
-      "raw": 0.7,
-      "calibrated": 0.9,
+      "raw": 1.0,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E060",
       "correct": false,
-      "raw": 0.3,
-      "calibrated": 0.0,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -377,7 +353,7 @@
       "id": "E061",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -385,15 +361,15 @@
       "id": "E065",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E066",
       "correct": true,
-      "raw": 0.8,
-      "calibrated": 0.9,
+      "raw": 0.5,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -401,31 +377,31 @@
       "id": "E067",
       "correct": true,
       "raw": 1.0,
-      "calibrated": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E068",
       "correct": true,
-      "raw": 0.8,
-      "calibrated": 0.9,
+      "raw": 0.9,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E069",
       "correct": true,
-      "raw": 0.5,
-      "calibrated": 0.6000000000000001,
+      "raw": 0.6,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
     {
       "id": "E071",
       "correct": true,
-      "raw": 0.5,
-      "calibrated": 0.6000000000000001,
+      "raw": 0.8,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     },
@@ -433,7 +409,7 @@
       "id": "E072",
       "correct": true,
       "raw": 0.4,
-      "calibrated": 0.3000000000000001,
+      "calibrated": 0.7142857142857143,
       "self_report": 1.0,
       "abstained": false
     }
